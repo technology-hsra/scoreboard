@@ -13,11 +13,11 @@
             background-color: #000; 
         }
         
-        /* Forces the video player to fill the entire screen space immediately */
+        /* Forces the video player to fill the screen space */
         video { 
             width: 100vw;
             height: 100vh;
-            object-fit: cover; /* 'cover' stretches it border-to-border. Change to 'contain' if it cuts off edges */
+            object-fit: contain; /* Keeps aspect ratio neat. Change to 'cover' if you want it to stretch border-to-border */
             display: block;
         }
     </style>
@@ -25,7 +25,7 @@
 <body>
 
     <video autoplay loop muted playsinline>
-        <source src="camera flash.mp4" type="video/mp4">
+        <source src="Camera%20Flash.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
 
